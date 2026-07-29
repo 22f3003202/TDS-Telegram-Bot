@@ -1,0 +1,11 @@
+python-telegram-bot
+openai
+boto3
+pandas
+numpy
+requests
+beautifulsoup4
+openpyxl
+lxml
+python-dotenv
+httpx
